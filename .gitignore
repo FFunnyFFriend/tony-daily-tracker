@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local data (optional: some people may want to keep it in git for a starter template)
+# tony_health_data.json
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2026-06-16",
+    "vomiting": false,
+    "vomiting_count": 0,
+    "vomiting_notes": "",
+    "diarrhea": false,
+    "diarrhea_consistency": "",
+    "diarrhea_count": 0,
+    "diarrhea_notes": "",
+    "energy_level": 5,
+    "litter_pee": 4,
+    "litter_poop": 1,
+    "litter_notes": "",
+    "other_notes": "Drinking more water"
+  }
+]
